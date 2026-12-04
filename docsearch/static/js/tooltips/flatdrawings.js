@@ -2,6 +2,7 @@ const allFieldLabels = document.querySelectorAll("[id^='div_id_'] label")
 const fieldDescriptions = {
   "Location sets": `
     <p>Unique Area and Section combinations used to record project locations. If a drawing represents multiple project locations, each Area/Section location combination should be entered here.</p>
+    <p>*Note: For drawings that represent the entire district or where there are too many locations to practically record (Tube Drawings, etc.), please record at least one Area/Section combination and add a note to the Description field about the nature of the project locations ("Districwide", etc.).</p>
     <p>Background:</p>
     <p>Historically, flat file documents were organized by project location using established Public Land Survey System Area and Section grids.</p>
     <p>The numbering of Areas starts in the northwest end of the county, runs east to the lake and then starts back at the west end of the county. This number also represents the first number of the Cook County Property Identification Number – PIN.</p>
